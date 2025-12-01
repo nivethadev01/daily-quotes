@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Motivation Quote Generator - Get inspired with motivational quotes">
+    <title>Daily Motivation Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container for the quote generator -->
+    <div class="container">
+        <!-- Header section -->
+        <header>
+            <h1 class="title">Daily Motivation</h1>
+            <p class="subtitle">Get inspired every day</p>
+        </header>
+
+        <!-- Quote display section -->
+        <div class="quote-box">
+            <div class="quote-icon">"</div>
+            <p class="quote-text" id="quoteText">Loading your daily motivation...</p>
+            <p class="quote-author" id="quoteAuthor">- Anonymous</p>
+        </div>
+
+        <!-- New quote button -->
+        <button class="new-quote-btn" id="newQuoteBtn">
+            <span>New Quote</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+
+        <!-- Optional: Custom quote input section -->
+        <div class="custom-quote-section">
+            <h3 class="custom-title">Add Your Own Quote</h3>
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="customQuoteInput" 
+                    class="custom-input" 
+                    placeholder="Enter your motivational quote..."
+                    maxlength="200"
+                >
+                <input 
+                    type="text" 
+                    id="customAuthorInput" 
+                    class="custom-input" 
+                    placeholder="Author (optional)"
+                    maxlength="50"
+                >
+                <button class="add-quote-btn" id="addQuoteBtn">Add Quote</button>
+            </div>
+            <p class="feedback-message" id="feedbackMessage"></p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with ❤️ for daily inspiration</p>
+        </footer>
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
